@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Jorge Aguilar
+N:Aguilar;Jorge;;;
+ORG:Neurominería
+TITLE:Director TI
+EMAIL;TYPE=WORK:jorge@neuromineria.cl
+TEL;TYPE=CELL:+56936778059
+URL:https://neuromineria.cl
+END:VCARD

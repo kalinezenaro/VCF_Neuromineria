@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Paula Sánchez
+N:Sánchez;Paula;;;
+ORG:Neurominería
+TITLE:Prevencionista de Riesgos
+EMAIL;TYPE=WORK:Paula@organizacionalmente.cl
+EMAIL;TYPE=WORK:paula@neuromineria.cl
+URL:https://neuromineria.cl
+END:VCARD
